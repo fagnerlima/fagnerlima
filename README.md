@@ -1,20 +1,21 @@
 # Fagner Lima
 
-Senior full-stack software engineer from João Pessoa, Brazil. Since 2020 I've been building and evolving enterprise systems with Java/Spring Boot and Angular, and since 2022 I've led development teams technically while staying hands-on with the code.
+Tech Lead and Software Engineering Specialist from João Pessoa, Brazil, with more than 10 years of experience in software development and more than 4 years in technical leadership and management of teams of up to 12 people. I work at the intersection of engineering management, software architecture and hands-on development, with Java and Spring on the back end and Angular on the front end.
 
-Outside my day job, I'm the founder of **[IF Dev Tecnologia](https://ifdev.com.br)**, where I build my own products and custom apps and systems:
+I'm also the founder of **[IF Dev Tecnologia](https://ifdev.com.br)**, where I build my own products:
 
-- **Conta Certeira** (live): free Brazilian calculators that run in the browser, no sign-up, mobile first.
+- **[Conta Certeira](https://contacerteira.com.br)** (live): free Brazilian calculators, with no sign-up and the calculation done in the browser, citing official sources and effective dates.
 
 ## Stack
 
 | Area | | Tools |
 | --- | --- | --- |
-| Back end | <img src="https://skillicons.dev/icons?i=java,spring,postgres,supabase" height="36" alt="Java, Spring, PostgreSQL, Supabase"> | Java, Spring Boot, Spring Data JPA, PostgreSQL, Supabase |
-| Front end | <img src="https://skillicons.dev/icons?i=ts,angular,react,astro" height="36" alt="TypeScript, Angular, React, Astro"> | TypeScript, Angular, React, Astro |
-| Mobile | <img src="https://skillicons.dev/icons?i=flutter" height="36" alt="Flutter"> | Flutter, Dart |
-| Cloud | <img src="https://skillicons.dev/icons?i=aws,cloudflare" height="36" alt="AWS, Cloudflare"> | AWS Serverless (Lambda, S3, SNS, API Gateway), Cloudflare |
-| DevOps | <img src="https://skillicons.dev/icons?i=docker,githubactions" height="36" alt="Docker, GitHub Actions"> | Docker, OpenTofu, GitHub Actions |
+| Back end | <img src="https://skillicons.dev/icons?i=java,spring,nodejs,nestjs" height="36" alt="Java, Spring, Node.js, NestJS"> | Java, Spring Boot, Node.js, NestJS, TypeScript, microservices, REST APIs |
+| Front end | <img src="https://skillicons.dev/icons?i=angular,ts,tailwind" height="36" alt="Angular, TypeScript, Tailwind"> | Angular, TypeScript, Tailwind |
+| Data | <img src="https://skillicons.dev/icons?i=postgres,mysql" height="36" alt="PostgreSQL, MySQL"> | PostgreSQL, MySQL |
+| Cloud and DevOps | <img src="https://skillicons.dev/icons?i=aws,docker,gitlab,githubactions" height="36" alt="AWS, Docker, GitLab, GitHub Actions"> | AWS (Lambda, S3, SNS, SQS, API Gateway, CloudWatch), serverless, Docker, GitLab CI, GitHub Actions, ELK, n8n, observability |
+| Quality | | Automated testing (JUnit, Jasmine, Jest), code review |
+| Generative AI | | Claude Code, Codex, Cursor, Antigravity, NotebookLM, AI agents |
 
 ## Open source
 
@@ -25,4 +26,4 @@ Outside my day job, I'm the founder of **[IF Dev Tecnologia](https://ifdev.com.b
 
 ## Contact
 
-[fagnerlima.com](https://fagnerlima.com)
+[fagnerlima.com](https://fagnerlima.com) · [LinkedIn](https://www.linkedin.com/in/fagnerlima/)
