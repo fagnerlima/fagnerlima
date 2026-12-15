@@ -1,6 +1,6 @@
 # Fagner Lima
 
-[English](README.md) · [Português](README.pt-BR.md) · **Español**
+🇺🇸 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 **Español**
 
 Tech Lead y Especialista en Ingeniería de Software de João Pessoa, Brasil, con más de 10 años de experiencia en desarrollo de software y más de 4 años en liderazgo técnico y gestión de equipos de hasta 12 profesionales. Trabajo en la intersección entre el liderazgo técnico, la arquitectura de software y el desarrollo hands-on, con Java y Spring en el back end y Angular en el front end.
 
@@ -10,14 +10,14 @@ También soy fundador de **[IF Dev Tecnologia](https://ifdev.com.br)**, donde cr
 
 ## Stack
 
-| Área | | Herramientas |
-| --- | --- | --- |
-| Back end | <img src="https://skillicons.dev/icons?i=java,spring,nodejs,nestjs" height="36" alt="Java, Spring, Node.js, NestJS"> | Java (8, 11, 17 y 21), Spring Boot, Node.js, NestJS, TypeScript, microservicios, API REST, mensajería (SQS, SNS), integración con pasarelas de pago (Pagar.me) |
-| Front end | <img src="https://skillicons.dev/icons?i=angular,ts,tailwind" height="36" alt="Angular, TypeScript, Tailwind"> | Angular, TypeScript, Tailwind |
-| Datos | <img src="https://skillicons.dev/icons?i=postgres,mysql" height="36" alt="PostgreSQL, MySQL"> | PostgreSQL, MySQL |
-| Cloud y DevOps | <img src="https://skillicons.dev/icons?i=aws,docker,gitlab,githubactions" height="36" alt="AWS, Docker, GitLab, GitHub Actions"> | AWS (Lambda, S3, SNS, SQS, EventBridge, API Gateway, EC2, RDS, Cognito, CloudFront, CloudWatch, CodeDeploy, ElastiCache), serverless, Docker, GitLab CI, GitHub Actions, ELK, n8n, observabilidad |
-| Calidad | | Pruebas automatizadas (JUnit, Jasmine, Jest), code review |
-| IA generativa | | Claude Code, Codex, Cursor, Antigravity, NotebookLM, agentes de IA |
+| Área | Herramientas |
+| --- | --- |
+| Back end | <img src="https://skillicons.dev/icons?i=java,spring,nodejs,nestjs" height="36" alt="Java, Spring, Node.js, NestJS"><br>Java (8, 11, 17 y 21), Spring Boot, Node.js, NestJS, TypeScript, microservicios, API REST, mensajería (SQS, SNS), integración con pasarelas de pago (Pagar.me) |
+| Front end | <img src="https://skillicons.dev/icons?i=angular,ts,tailwind" height="36" alt="Angular, TypeScript, Tailwind"><br>Angular, TypeScript, Tailwind |
+| Datos | <img src="https://skillicons.dev/icons?i=postgres,mysql" height="36" alt="PostgreSQL, MySQL"><br>PostgreSQL, MySQL |
+| Cloud y DevOps | <img src="https://skillicons.dev/icons?i=aws,docker,gitlab,githubactions" height="36" alt="AWS, Docker, GitLab, GitHub Actions"><br>AWS (Lambda, S3, SNS, SQS, EventBridge, API Gateway, EC2, RDS, Cognito, CloudFront, CloudWatch, CodeDeploy, ElastiCache), serverless, Docker, GitLab CI, GitHub Actions, ELK, n8n, observabilidad |
+| Calidad | Pruebas automatizadas (JUnit, Jasmine, Jest), code review |
+| IA generativa | Claude Code, Codex, Cursor, Antigravity, NotebookLM, agentes de IA |
 
 ## Open source
 
